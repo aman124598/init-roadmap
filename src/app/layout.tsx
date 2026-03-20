@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { Space_Grotesk, Fraunces } from "next/font/google";
+import { Analytics } from "@vercel/analytics/next";
 import "./globals.css";
 
 const spaceGrotesk = Space_Grotesk({
@@ -32,6 +33,7 @@ export default function RootLayout({
         <footer className="mx-auto w-full max-w-7xl px-5 pb-8 text-xs text-stone-600 sm:px-8">
           Download links point to official sources where possible. Always verify files before installation.
         </footer>
+        <Analytics />
       </body>
     </html>
   );
