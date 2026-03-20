@@ -1,0 +1,619 @@
+{
+  "domains": [
+    {
+      "id": "web-development",
+      "name": "Web Development",
+      "description": "Build websites and web apps with frontend and backend basics.",
+      "audience": "Best for HTML, CSS, JavaScript beginners",
+      "color": "#D4693F"
+    },
+    {
+      "id": "python",
+      "name": "Python",
+      "description": "Start coding scripts, automation, APIs, and data tools.",
+      "audience": "Best for absolute beginners",
+      "color": "#1F7A6C"
+    },
+    {
+      "id": "c-cpp",
+      "name": "C / C++",
+      "description": "Learn systems programming and performance-focused development.",
+      "audience": "Best for academic and low-level programming",
+      "color": "#355C7D"
+    },
+    {
+      "id": "java",
+      "name": "Java",
+      "description": "Build desktop apps, backend services, and Android-ready foundations.",
+      "audience": "Best for OOP and enterprise foundations",
+      "color": "#A14A3C"
+    },
+    {
+      "id": "mobile-development",
+      "name": "Mobile Development",
+      "description": "Prepare tools to build Android and cross-platform apps.",
+      "audience": "Best for app builders",
+      "color": "#4E7C3A"
+    },
+    {
+      "id": "data-science",
+      "name": "Data Science",
+      "description": "Set up notebooks and libraries for analysis and ML learning.",
+      "audience": "Best for data analysis starters",
+      "color": "#7D5A50"
+    },
+    {
+      "id": "devops",
+      "name": "DevOps",
+      "description": "Install tools for source control, containers, and automation.",
+      "audience": "Best for deployment and infrastructure basics",
+      "color": "#2F4858"
+    },
+    {
+      "id": "cybersecurity",
+      "name": "Cybersecurity",
+      "description": "Prepare tools for network analysis, security testing, and hardening.",
+      "audience": "Best for security learners and ethical hacking basics",
+      "color": "#5A3E36"
+    },
+    {
+      "id": "cloud-computing",
+      "name": "Cloud Computing",
+      "description": "Set up CLIs and IaC tools for modern cloud workflows.",
+      "audience": "Best for AWS/Azure/GCP beginner cloud paths",
+      "color": "#2B6E8A"
+    },
+    {
+      "id": "game-development",
+      "name": "Game Development",
+      "description": "Install engines and tools for 2D/3D game creation.",
+      "audience": "Best for indie game makers and engine learners",
+      "color": "#6A4C93"
+    },
+    {
+      "id": "ai-ml-engineering",
+      "name": "AI / ML Engineering",
+      "description": "Build your environment for model training, experimentation, and deployment.",
+      "audience": "Best for machine learning and deep learning starters",
+      "color": "#3C6E47"
+    }
+  ],
+  "categories": [
+    "Editor / IDE",
+    "Runtime / SDK",
+    "Package Manager",
+    "Version Control",
+    "Build Tools",
+    "Extensions",
+    "Utilities"
+  ],
+  "tools": [
+    {
+      "id": "vscode",
+      "name": "Visual Studio Code",
+      "domainIds": [
+        "web-development",
+        "python",
+        "c-cpp",
+        "java",
+        "mobile-development",
+        "data-science",
+        "devops",
+        "cybersecurity",
+        "cloud-computing",
+        "game-development",
+        "ai-ml-engineering"
+      ],
+      "category": "Editor / IDE",
+      "level": "beginner",
+      "description": "Lightweight code editor with a huge extension ecosystem.",
+      "officialSite": "https://code.visualstudio.com",
+      "links": {
+        "windows": "https://code.visualstudio.com/download",
+        "mac": "https://code.visualstudio.com/download",
+        "linux": "https://code.visualstudio.com/download"
+      },
+      "tags": [
+        "editor",
+        "extensions",
+        "starter"
+      ],
+      "lastVerified": "2026-03-20"
+    },
+    {
+      "id": "git",
+      "name": "Git",
+      "domainIds": [
+        "web-development",
+        "python",
+        "c-cpp",
+        "java",
+        "mobile-development",
+        "data-science",
+        "devops",
+        "cybersecurity",
+        "cloud-computing",
+        "game-development",
+        "ai-ml-engineering"
+      ],
+      "category": "Version Control",
+      "level": "beginner",
+      "description": "Tracks code changes and enables collaboration with GitHub/GitLab.",
+      "officialSite": "https://git-scm.com",
+      "links": {
+        "windows": "https://git-scm.com/download/win",
+        "mac": "https://git-scm.com/download/mac",
+        "linux": "https://git-scm.com/download/linux"
+      },
+      "tags": [
+        "git",
+        "collaboration"
+      ],
+      "lastVerified": "2026-03-20"
+    },
+    {
+      "id": "nodejs",
+      "name": "Node.js (LTS)",
+      "domainIds": [
+        "web-development"
+      ],
+      "category": "Runtime / SDK",
+      "level": "beginner",
+      "description": "JavaScript runtime needed for modern web tooling and backend apps.",
+      "officialSite": "https://nodejs.org",
+      "links": {
+        "windows": "https://nodejs.org/en/download",
+        "mac": "https://nodejs.org/en/download",
+        "linux": "https://nodejs.org/en/download"
+      },
+      "tags": [
+        "javascript",
+        "runtime"
+      ],
+      "lastVerified": "2026-03-20"
+    },
+    {
+      "id": "postman",
+      "name": "Postman",
+      "domainIds": [
+        "web-development"
+      ],
+      "category": "Utilities",
+      "level": "intermediate",
+      "description": "Test REST APIs quickly with a visual interface.",
+      "officialSite": "https://www.postman.com",
+      "links": {
+        "windows": "https://www.postman.com/downloads/",
+        "mac": "https://www.postman.com/downloads/",
+        "linux": "https://www.postman.com/downloads/"
+      },
+      "tags": [
+        "api",
+        "testing"
+      ],
+      "lastVerified": "2026-03-20"
+    },
+    {
+      "id": "python",
+      "name": "Python",
+      "domainIds": [
+        "python",
+        "data-science"
+      ],
+      "category": "Runtime / SDK",
+      "level": "beginner",
+      "description": "Core language runtime for Python development.",
+      "officialSite": "https://www.python.org",
+      "links": {
+        "windows": "https://www.python.org/downloads/windows/",
+        "mac": "https://www.python.org/downloads/macos/",
+        "linux": "https://www.python.org/downloads/source/"
+      },
+      "tags": [
+        "python",
+        "runtime"
+      ],
+      "lastVerified": "2026-03-20"
+    },
+    {
+      "id": "pycharm",
+      "name": "PyCharm Community",
+      "domainIds": [
+        "python"
+      ],
+      "category": "Editor / IDE",
+      "level": "intermediate",
+      "description": "Python-focused IDE with debugger and environment tools.",
+      "officialSite": "https://www.jetbrains.com/pycharm/",
+      "links": {
+        "windows": "https://www.jetbrains.com/pycharm/download/",
+        "mac": "https://www.jetbrains.com/pycharm/download/",
+        "linux": "https://www.jetbrains.com/pycharm/download/"
+      },
+      "tags": [
+        "ide",
+        "python"
+      ],
+      "lastVerified": "2026-03-20"
+    },
+    {
+      "id": "jupyter",
+      "name": "JupyterLab",
+      "domainIds": [
+        "python",
+        "data-science"
+      ],
+      "category": "Utilities",
+      "level": "beginner",
+      "description": "Interactive notebooks for experiments and data analysis.",
+      "officialSite": "https://jupyter.org",
+      "links": {
+        "windows": "https://jupyter.org/install",
+        "mac": "https://jupyter.org/install",
+        "linux": "https://jupyter.org/install"
+      },
+      "tags": [
+        "notebook",
+        "analysis"
+      ],
+      "lastVerified": "2026-03-20"
+    },
+    {
+      "id": "mingw",
+      "name": "MinGW-w64",
+      "domainIds": [
+        "c-cpp"
+      ],
+      "category": "Build Tools",
+      "level": "beginner",
+      "description": "Windows-friendly GCC and G++ compiler toolchain.",
+      "officialSite": "https://www.mingw-w64.org/",
+      "links": {
+        "windows": "https://www.mingw-w64.org/downloads/"
+      },
+      "tags": [
+        "compiler",
+        "gcc"
+      ],
+      "lastVerified": "2026-03-20"
+    },
+    {
+      "id": "clang",
+      "name": "LLVM / Clang",
+      "domainIds": [
+        "c-cpp"
+      ],
+      "category": "Build Tools",
+      "level": "advanced",
+      "description": "Alternative modern compiler for C/C++ projects.",
+      "officialSite": "https://llvm.org",
+      "links": {
+        "windows": "https://releases.llvm.org/download.html",
+        "mac": "https://releases.llvm.org/download.html",
+        "linux": "https://releases.llvm.org/download.html"
+      },
+      "tags": [
+        "compiler",
+        "clang"
+      ],
+      "lastVerified": "2026-03-20"
+    },
+    {
+      "id": "jdk",
+      "name": "OpenJDK (Temurin)",
+      "domainIds": [
+        "java",
+        "mobile-development"
+      ],
+      "category": "Runtime / SDK",
+      "level": "beginner",
+      "description": "Java Development Kit required for Java and Android tooling.",
+      "officialSite": "https://adoptium.net",
+      "links": {
+        "windows": "https://adoptium.net/temurin/releases/",
+        "mac": "https://adoptium.net/temurin/releases/",
+        "linux": "https://adoptium.net/temurin/releases/"
+      },
+      "tags": [
+        "java",
+        "jdk"
+      ],
+      "lastVerified": "2026-03-20"
+    },
+    {
+      "id": "intellij",
+      "name": "IntelliJ IDEA Community",
+      "domainIds": [
+        "java"
+      ],
+      "category": "Editor / IDE",
+      "level": "intermediate",
+      "description": "Powerful Java IDE for structured projects and debugging.",
+      "officialSite": "https://www.jetbrains.com/idea/",
+      "links": {
+        "windows": "https://www.jetbrains.com/idea/download/",
+        "mac": "https://www.jetbrains.com/idea/download/",
+        "linux": "https://www.jetbrains.com/idea/download/"
+      },
+      "tags": [
+        "java",
+        "ide"
+      ],
+      "lastVerified": "2026-03-20"
+    },
+    {
+      "id": "android-studio",
+      "name": "Android Studio",
+      "domainIds": [
+        "mobile-development"
+      ],
+      "category": "Editor / IDE",
+      "level": "beginner",
+      "description": "Official IDE for native Android development.",
+      "officialSite": "https://developer.android.com/studio",
+      "links": {
+        "windows": "https://developer.android.com/studio",
+        "mac": "https://developer.android.com/studio",
+        "linux": "https://developer.android.com/studio"
+      },
+      "tags": [
+        "android",
+        "mobile"
+      ],
+      "lastVerified": "2026-03-20"
+    },
+    {
+      "id": "flutter",
+      "name": "Flutter SDK",
+      "domainIds": [
+        "mobile-development"
+      ],
+      "category": "Runtime / SDK",
+      "level": "intermediate",
+      "description": "Cross-platform framework for Android, iOS, web, and desktop apps.",
+      "officialSite": "https://flutter.dev",
+      "links": {
+        "windows": "https://docs.flutter.dev/get-started/install/windows",
+        "mac": "https://docs.flutter.dev/get-started/install/macos",
+        "linux": "https://docs.flutter.dev/get-started/install/linux"
+      },
+      "tags": [
+        "mobile",
+        "cross-platform"
+      ],
+      "lastVerified": "2026-03-20"
+    },
+    {
+      "id": "anaconda",
+      "name": "Anaconda",
+      "domainIds": [
+        "data-science"
+      ],
+      "category": "Package Manager",
+      "level": "intermediate",
+      "description": "Data science distribution with Conda and popular libraries.",
+      "officialSite": "https://www.anaconda.com",
+      "links": {
+        "windows": "https://www.anaconda.com/download",
+        "mac": "https://www.anaconda.com/download",
+        "linux": "https://www.anaconda.com/download"
+      },
+      "tags": [
+        "conda",
+        "ml"
+      ],
+      "lastVerified": "2026-03-20"
+    },
+    {
+      "id": "docker",
+      "name": "Docker Desktop",
+      "domainIds": [
+        "devops",
+        "web-development"
+      ],
+      "category": "Utilities",
+      "level": "beginner",
+      "description": "Run containers locally for development and deployment workflows.",
+      "officialSite": "https://www.docker.com",
+      "links": {
+        "windows": "https://www.docker.com/products/docker-desktop/",
+        "mac": "https://www.docker.com/products/docker-desktop/",
+        "linux": "https://docs.docker.com/desktop/setup/install/linux/"
+      },
+      "tags": [
+        "containers",
+        "devops"
+      ],
+      "lastVerified": "2026-03-20"
+    },
+    {
+      "id": "github-cli",
+      "name": "GitHub CLI",
+      "domainIds": [
+        "devops"
+      ],
+      "category": "Utilities",
+      "level": "advanced",
+      "description": "Manage repositories and workflows directly from terminal.",
+      "officialSite": "https://cli.github.com",
+      "links": {
+        "windows": "https://cli.github.com/",
+        "mac": "https://cli.github.com/",
+        "linux": "https://cli.github.com/"
+      },
+      "tags": [
+        "automation",
+        "cli"
+      ],
+      "lastVerified": "2026-03-20"
+    },
+    {
+      "id": "wireshark",
+      "name": "Wireshark",
+      "domainIds": [
+        "cybersecurity"
+      ],
+      "category": "Utilities",
+      "level": "beginner",
+      "description": "Capture and inspect network packets for troubleshooting and security analysis.",
+      "officialSite": "https://www.wireshark.org",
+      "links": {
+        "windows": "https://www.wireshark.org/download.html",
+        "mac": "https://www.wireshark.org/download.html",
+        "linux": "https://www.wireshark.org/download.html"
+      },
+      "tags": [
+        "network",
+        "analysis"
+      ],
+      "lastVerified": "2026-03-20"
+    },
+    {
+      "id": "nmap",
+      "name": "Nmap",
+      "domainIds": [
+        "cybersecurity"
+      ],
+      "category": "Utilities",
+      "level": "intermediate",
+      "description": "Network scanner used for host discovery and security auditing.",
+      "officialSite": "https://nmap.org",
+      "links": {
+        "windows": "https://nmap.org/download.html",
+        "mac": "https://nmap.org/download.html",
+        "linux": "https://nmap.org/download.html"
+      },
+      "tags": [
+        "security",
+        "scanner"
+      ],
+      "lastVerified": "2026-03-20"
+    },
+    {
+      "id": "aws-cli",
+      "name": "AWS CLI",
+      "domainIds": [
+        "cloud-computing"
+      ],
+      "category": "Utilities",
+      "level": "beginner",
+      "description": "Command-line tool to interact with AWS services.",
+      "officialSite": "https://aws.amazon.com/cli/",
+      "links": {
+        "windows": "https://docs.aws.amazon.com/cli/latest/userguide/getting-started-install.html",
+        "mac": "https://docs.aws.amazon.com/cli/latest/userguide/getting-started-install.html",
+        "linux": "https://docs.aws.amazon.com/cli/latest/userguide/getting-started-install.html"
+      },
+      "tags": [
+        "aws",
+        "cloud"
+      ],
+      "lastVerified": "2026-03-20"
+    },
+    {
+      "id": "terraform",
+      "name": "Terraform",
+      "domainIds": [
+        "cloud-computing",
+        "devops"
+      ],
+      "category": "Build Tools",
+      "level": "advanced",
+      "description": "Infrastructure as code tool to provision cloud resources safely.",
+      "officialSite": "https://developer.hashicorp.com/terraform",
+      "links": {
+        "windows": "https://developer.hashicorp.com/terraform/install",
+        "mac": "https://developer.hashicorp.com/terraform/install",
+        "linux": "https://developer.hashicorp.com/terraform/install"
+      },
+      "tags": [
+        "iac",
+        "cloud"
+      ],
+      "lastVerified": "2026-03-20"
+    },
+    {
+      "id": "unity-hub",
+      "name": "Unity Hub",
+      "domainIds": [
+        "game-development"
+      ],
+      "category": "Editor / IDE",
+      "level": "beginner",
+      "description": "Manage Unity editor versions and start game projects quickly.",
+      "officialSite": "https://unity.com/download",
+      "links": {
+        "windows": "https://unity.com/download",
+        "mac": "https://unity.com/download",
+        "linux": "https://unity.com/download"
+      },
+      "tags": [
+        "engine",
+        "games"
+      ],
+      "lastVerified": "2026-03-20"
+    },
+    {
+      "id": "godot",
+      "name": "Godot Engine",
+      "domainIds": [
+        "game-development"
+      ],
+      "category": "Editor / IDE",
+      "level": "intermediate",
+      "description": "Open-source game engine for 2D and 3D game development.",
+      "officialSite": "https://godotengine.org",
+      "links": {
+        "windows": "https://godotengine.org/download/windows/",
+        "mac": "https://godotengine.org/download/macos/",
+        "linux": "https://godotengine.org/download/linux/"
+      },
+      "tags": [
+        "engine",
+        "open-source"
+      ],
+      "lastVerified": "2026-03-20"
+    },
+    {
+      "id": "pytorch",
+      "name": "PyTorch",
+      "domainIds": [
+        "ai-ml-engineering"
+      ],
+      "category": "Package Manager",
+      "level": "intermediate",
+      "description": "Deep learning framework for model building and experimentation.",
+      "officialSite": "https://pytorch.org",
+      "links": {
+        "windows": "https://pytorch.org/get-started/locally/",
+        "mac": "https://pytorch.org/get-started/locally/",
+        "linux": "https://pytorch.org/get-started/locally/"
+      },
+      "tags": [
+        "ml",
+        "deep-learning"
+      ],
+      "lastVerified": "2026-03-20"
+    },
+    {
+      "id": "cuda-toolkit",
+      "name": "NVIDIA CUDA Toolkit",
+      "domainIds": [
+        "ai-ml-engineering"
+      ],
+      "category": "Runtime / SDK",
+      "level": "advanced",
+      "description": "GPU acceleration toolkit for training and running compute-heavy ML workloads.",
+      "officialSite": "https://developer.nvidia.com/cuda-toolkit",
+      "links": {
+        "windows": "https://developer.nvidia.com/cuda-downloads",
+        "linux": "https://developer.nvidia.com/cuda-downloads"
+      },
+      "tags": [
+        "gpu",
+        "acceleration"
+      ],
+      "lastVerified": "2026-03-20"
+    }
+  ]
+}

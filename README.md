@@ -1,36 +1,147 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# StarterStack
+
+StarterStack is a minimalist web app that helps beginners install the right development tools from one place.
+
+Instead of searching many websites, learners can:
+- Pick a tech domain
+- See curated tools for that domain
+- Filter by operating system
+- Follow level-wise recommendations: Beginner, Intermediate, Advanced
+- Open trusted official install links
+
+## Why StarterStack
+
+Beginners often get stuck before writing their first line of code because setup is fragmented.
+
+StarterStack solves that by giving a clear, domain-based starter pack with practical defaults and less noise.
+
+## Current Domains
+
+- Web Development
+- Python
+- C / C++
+- Java
+- Mobile Development
+- Data Science
+- DevOps
+- Cybersecurity
+- Cloud Computing
+- Game Development
+- AI / ML Engineering
+
+## Core Features
+
+- Domain cards on the homepage
+- Domain-specific tool listing pages
+- Search by name/category/tag
+- OS filter: Windows, macOS, Linux
+- Level filter: Beginner, Intermediate, Advanced
+- Tool metadata:
+	- Category
+	- Level
+	- Tags
+	- Last verified date
+	- Official site and install link
+
+## Tech Stack
+
+- Next.js 16 (App Router)
+- React 19
+- TypeScript
+- Tailwind CSS 4
+
+## Project Structure
+
+```text
+src/
+	app/
+		page.tsx
+		domains/[domainId]/page.tsx
+	components/
+		domain-card.tsx
+		domain-tools-view.tsx
+		filter-bar.tsx
+		tool-card.tsx
+	data/
+		catalog.json
+	lib/
+		catalog.ts
+	types/
+		catalog.ts
+```
 
 ## Getting Started
 
-First, run the development server:
+1. Install dependencies
+
+```bash
+npm install
+```
+
+2. Start local development
 
 ```bash
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+3. Open in browser
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+```text
+http://localhost:3000
+```
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## Available Scripts
 
-## Learn More
+```bash
+npm run dev    # start development server
+npm run build  # create production build
+npm run start  # start production server
+npm run lint   # run eslint
+```
 
-To learn more about Next.js, take a look at the following resources:
+## Data Source
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+All starter-pack content currently comes from:
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+- src/data/catalog.json
 
-## Deploy on Vercel
+Each tool entry includes:
+- id
+- name
+- domainIds
+- category
+- level
+- description
+- officialSite
+- links (OS-specific)
+- tags
+- lastVerified
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+## Content Update Workflow
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+To add a new domain:
+1. Add a domain object inside domains in src/data/catalog.json
+2. Add at least 2 to 3 tools mapped to that domainId
+3. Ensure links point to official download pages
+4. Set appropriate level: beginner, intermediate, or advanced
+5. Update lastVerified date
+
+To add a tool to an existing domain:
+1. Add a new tool object in tools
+2. Include domainId in domainIds
+3. Add a Windows link at minimum
+
+## Safety Note
+
+StarterStack links users to external websites. Always verify download files and prefer official vendor pages.
+
+## Roadmap
+
+- Better link validation workflow
+- More domains and curated tool packs
+- Per-tool install steps
+- Beginner checklists and progress tracking
+
+## License
+
+This project is currently unlicensed. Add a license file before public distribution.
