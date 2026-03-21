@@ -13,12 +13,12 @@ export async function generateMetadata({ params }: DomainPageProps): Promise<Met
 
   if (!domain) {
     return {
-      title: "Domain not found | StarterStack",
+      title: "Stack not found | StarterStack",
     };
   }
 
   return {
-    title: `${domain.name} Starter Pack | StarterStack`,
+    title: `${domain.name} Goal Stack | StarterStack`,
     description: domain.description,
   };
 }

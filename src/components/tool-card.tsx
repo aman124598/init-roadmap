@@ -1,4 +1,4 @@
-import { getInstallLink, hasInstallLinkForOS } from "@/lib/catalog";
+import { getInstallLink, getToolPriority, hasInstallLinkForOS } from "@/lib/catalog";
 import { OSKey, Tool } from "@/types/catalog";
 
 type ToolCardProps = {
@@ -9,6 +9,7 @@ type ToolCardProps = {
 export function ToolCard({ tool, os }: ToolCardProps) {
   const installLink = getInstallLink(tool, os);
   const hasNativeOSLink = hasInstallLinkForOS(tool, os);
+  const priority = getToolPriority(tool);
   const levelClass =
     tool.level === "beginner"
       ? "bg-[var(--accent)] text-white"
@@ -20,9 +21,17 @@ export function ToolCard({ tool, os }: ToolCardProps) {
     <article className="rounded-2xl border border-stone-200 bg-[var(--surface)] p-4 shadow-sm transition hover:border-stone-400 hover:shadow-md">
       <div className="flex flex-wrap items-center justify-between gap-2">
         <h3 className="text-base font-semibold text-stone-900">{tool.name}</h3>
-        <span className={`rounded-full px-2.5 py-1 text-xs font-semibold uppercase tracking-wide ${levelClass}`}>
-          {tool.level}
-        </span>
+        <div className="flex items-center gap-2">
+          <span className={`rounded-full px-2.5 py-1 text-xs font-semibold uppercase tracking-wide ${levelClass}`}>
+            {tool.level}
+          </span>
+          <span
+            className={`rounded-full px-2.5 py-1 text-xs font-semibold uppercase tracking-wide ${priority === "required" ? "bg-emerald-700 text-emerald-50" : "bg-stone-200 text-stone-700"
+              }`}
+          >
+            {priority}
+          </span>
+        </div>
       </div>
 
       <p className="mt-2 text-sm text-stone-700">{tool.description}</p>

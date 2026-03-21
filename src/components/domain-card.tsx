@@ -18,13 +18,14 @@ export function DomainCard({ domain, count, index }: DomainCardProps) {
         className="mb-3 inline-flex rounded-full px-3 py-1 text-xs font-medium text-white"
         style={{ backgroundColor: domain.color }}
       >
-        {count} starter tools
+        {count} stack tools
       </span>
       <h3 className="text-lg font-semibold text-stone-900">{domain.name}</h3>
       <p className="mt-2 text-sm leading-6 text-stone-700">{domain.description}</p>
+      <p className="mt-2 text-sm font-medium text-stone-800">Goal: {domain.goal}</p>
       <p className="mt-3 text-xs text-stone-500">{domain.audience}</p>
       <div className="mt-4 inline-flex items-center gap-1 text-sm font-medium text-[var(--accent-2)]">
-        Open checklist
+        Launch stack
         <span className="transition group-hover:translate-x-0.5">-&gt;</span>
       </div>
     </Link>

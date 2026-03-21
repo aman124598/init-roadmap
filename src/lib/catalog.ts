@@ -1,5 +1,5 @@
 import catalogData from "@/data/catalog.json";
-import { Catalog, OSKey, Tool } from "@/types/catalog";
+import { Catalog, OSKey, Tool, ToolPriority } from "@/types/catalog";
 
 const catalog = catalogData as Catalog;
 
@@ -21,6 +21,10 @@ export function getInstallLink(tool: Tool, os: OSKey) {
 
 export function hasInstallLinkForOS(tool: Tool, os: OSKey) {
   return Boolean(tool.links[os]);
+}
+
+export function getToolPriority(tool: Tool): ToolPriority {
+  return tool.priority ?? "required";
 }
 
 export function isValidHttpUrl(candidate: string) {

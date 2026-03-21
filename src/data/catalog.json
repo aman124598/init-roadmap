@@ -5,6 +5,7 @@
       "name": "Web Development",
       "description": "Build websites and web apps with frontend and backend basics.",
       "audience": "Best for HTML, CSS, JavaScript beginners",
+      "goal": "Ship your first responsive website",
       "color": "#D4693F"
     },
     {
@@ -12,6 +13,7 @@
       "name": "Python",
       "description": "Start coding scripts, automation, APIs, and data tools.",
       "audience": "Best for absolute beginners",
+      "goal": "Automate real tasks with short scripts",
       "color": "#1F7A6C"
     },
     {
@@ -19,6 +21,7 @@
       "name": "C / C++",
       "description": "Learn systems programming and performance-focused development.",
       "audience": "Best for academic and low-level programming",
+      "goal": "Understand memory, compilers, and performance",
       "color": "#355C7D"
     },
     {
@@ -26,6 +29,7 @@
       "name": "Java",
       "description": "Build desktop apps, backend services, and Android-ready foundations.",
       "audience": "Best for OOP and enterprise foundations",
+      "goal": "Build structured backend services",
       "color": "#A14A3C"
     },
     {
@@ -33,6 +37,7 @@
       "name": "Mobile Development",
       "description": "Prepare tools to build Android and cross-platform apps.",
       "audience": "Best for app builders",
+      "goal": "Publish your first mobile app prototype",
       "color": "#4E7C3A"
     },
     {
@@ -40,6 +45,7 @@
       "name": "Data Science",
       "description": "Set up notebooks and libraries for analysis and ML learning.",
       "audience": "Best for data analysis starters",
+      "goal": "Analyze datasets and share insights quickly",
       "color": "#7D5A50"
     },
     {
@@ -47,6 +53,7 @@
       "name": "DevOps",
       "description": "Install tools for source control, containers, and automation.",
       "audience": "Best for deployment and infrastructure basics",
+      "goal": "Deploy apps with repeatable workflows",
       "color": "#2F4858"
     },
     {
@@ -54,6 +61,7 @@
       "name": "Cybersecurity",
       "description": "Prepare tools for network analysis, security testing, and hardening.",
       "audience": "Best for security learners and ethical hacking basics",
+      "goal": "Practice ethical testing in safe environments",
       "color": "#5A3E36"
     },
     {
@@ -61,6 +69,7 @@
       "name": "Cloud Computing",
       "description": "Set up CLIs and IaC tools for modern cloud workflows.",
       "audience": "Best for AWS/Azure/GCP beginner cloud paths",
+      "goal": "Provision cloud infrastructure from code",
       "color": "#2B6E8A"
     },
     {
@@ -68,6 +77,7 @@
       "name": "Game Development",
       "description": "Install engines and tools for 2D/3D game creation.",
       "audience": "Best for indie game makers and engine learners",
+      "goal": "Launch a playable 2D or 3D demo",
       "color": "#6A4C93"
     },
     {
@@ -75,6 +85,7 @@
       "name": "AI / ML Engineering",
       "description": "Build your environment for model training, experimentation, and deployment.",
       "audience": "Best for machine learning and deep learning starters",
+      "goal": "Train and ship your first ML model",
       "color": "#3C6E47"
     }
   ],
@@ -603,6 +614,7 @@
       ],
       "category": "Runtime / SDK",
       "level": "advanced",
+      "priority": "optional",
       "description": "GPU acceleration toolkit for training and running compute-heavy ML workloads.",
       "officialSite": "https://developer.nvidia.com/cuda-toolkit",
       "links": {
@@ -614,6 +626,969 @@
         "acceleration"
       ],
       "lastVerified": "2026-03-20"
+    },
+    {
+      "id": "pnpm",
+      "name": "pnpm",
+      "domainIds": [
+        "web-development"
+      ],
+      "category": "Package Manager",
+      "level": "beginner",
+      "priority": "required",
+      "description": "Fast and disk-efficient package manager for JavaScript and TypeScript projects.",
+      "officialSite": "https://pnpm.io",
+      "links": {
+        "windows": "https://pnpm.io/installation",
+        "mac": "https://pnpm.io/installation",
+        "linux": "https://pnpm.io/installation"
+      },
+      "tags": [
+        "node",
+        "package-manager"
+      ],
+      "lastVerified": "2026-03-21"
+    },
+    {
+      "id": "bun",
+      "name": "Bun",
+      "domainIds": [
+        "web-development"
+      ],
+      "category": "Runtime / SDK",
+      "level": "intermediate",
+      "priority": "optional",
+      "description": "High-performance JavaScript runtime and toolkit with package manager and bundler.",
+      "officialSite": "https://bun.sh",
+      "links": {
+        "windows": "https://bun.sh/docs/installation",
+        "mac": "https://bun.sh/docs/installation",
+        "linux": "https://bun.sh/docs/installation"
+      },
+      "tags": [
+        "javascript",
+        "runtime"
+      ],
+      "lastVerified": "2026-03-21"
+    },
+    {
+      "id": "playwright",
+      "name": "Playwright",
+      "domainIds": [
+        "web-development"
+      ],
+      "category": "Utilities",
+      "level": "advanced",
+      "priority": "optional",
+      "description": "End-to-end browser automation framework for reliable web app testing.",
+      "officialSite": "https://playwright.dev",
+      "links": {
+        "windows": "https://playwright.dev/docs/intro",
+        "mac": "https://playwright.dev/docs/intro",
+        "linux": "https://playwright.dev/docs/intro"
+      },
+      "tags": [
+        "testing",
+        "automation"
+      ],
+      "lastVerified": "2026-03-21"
+    },
+    {
+      "id": "uv",
+      "name": "uv",
+      "domainIds": [
+        "python",
+        "data-science",
+        "ai-ml-engineering"
+      ],
+      "category": "Package Manager",
+      "level": "intermediate",
+      "priority": "optional",
+      "description": "Fast Python package and project manager that can replace pip and virtualenv workflows.",
+      "officialSite": "https://docs.astral.sh/uv",
+      "links": {
+        "windows": "https://docs.astral.sh/uv/getting-started/installation/",
+        "mac": "https://docs.astral.sh/uv/getting-started/installation/",
+        "linux": "https://docs.astral.sh/uv/getting-started/installation/"
+      },
+      "tags": [
+        "python",
+        "package-manager"
+      ],
+      "lastVerified": "2026-03-21"
+    },
+    {
+      "id": "poetry",
+      "name": "Poetry",
+      "domainIds": [
+        "python"
+      ],
+      "category": "Package Manager",
+      "level": "intermediate",
+      "priority": "optional",
+      "description": "Dependency management and packaging tool for reproducible Python projects.",
+      "officialSite": "https://python-poetry.org",
+      "links": {
+        "windows": "https://python-poetry.org/docs/",
+        "mac": "https://python-poetry.org/docs/",
+        "linux": "https://python-poetry.org/docs/"
+      },
+      "tags": [
+        "python",
+        "dependency-management"
+      ],
+      "lastVerified": "2026-03-21"
+    },
+    {
+      "id": "cmake",
+      "name": "CMake",
+      "domainIds": [
+        "c-cpp"
+      ],
+      "category": "Build Tools",
+      "level": "intermediate",
+      "priority": "required",
+      "description": "Cross-platform build configuration system widely used in modern C and C++ projects.",
+      "officialSite": "https://cmake.org",
+      "links": {
+        "windows": "https://cmake.org/download/",
+        "mac": "https://cmake.org/download/",
+        "linux": "https://cmake.org/download/"
+      },
+      "tags": [
+        "build",
+        "cpp"
+      ],
+      "lastVerified": "2026-03-21"
+    },
+    {
+      "id": "vcpkg",
+      "name": "vcpkg",
+      "domainIds": [
+        "c-cpp"
+      ],
+      "category": "Package Manager",
+      "level": "intermediate",
+      "priority": "optional",
+      "description": "C and C++ dependency manager for consistent, reproducible package installs.",
+      "officialSite": "https://vcpkg.io",
+      "links": {
+        "windows": "https://learn.microsoft.com/en-us/vcpkg/get_started/get-started?pivots=shell-powershell",
+        "mac": "https://learn.microsoft.com/en-us/vcpkg/get_started/get-started?pivots=shell-bash",
+        "linux": "https://learn.microsoft.com/en-us/vcpkg/get_started/get-started?pivots=shell-bash"
+      },
+      "tags": [
+        "cpp",
+        "dependencies"
+      ],
+      "lastVerified": "2026-03-21"
+    },
+    {
+      "id": "maven",
+      "name": "Apache Maven",
+      "domainIds": [
+        "java"
+      ],
+      "category": "Build Tools",
+      "level": "beginner",
+      "priority": "required",
+      "description": "Standard Java build and dependency tool for many backend and enterprise projects.",
+      "officialSite": "https://maven.apache.org",
+      "links": {
+        "windows": "https://maven.apache.org/install.html",
+        "mac": "https://maven.apache.org/install.html",
+        "linux": "https://maven.apache.org/install.html"
+      },
+      "tags": [
+        "java",
+        "build"
+      ],
+      "lastVerified": "2026-03-21"
+    },
+    {
+      "id": "gradle",
+      "name": "Gradle",
+      "domainIds": [
+        "java",
+        "mobile-development"
+      ],
+      "category": "Build Tools",
+      "level": "intermediate",
+      "priority": "optional",
+      "description": "Flexible build automation tool used in Java and Android ecosystems.",
+      "officialSite": "https://gradle.org",
+      "links": {
+        "windows": "https://docs.gradle.org/current/userguide/installation.html",
+        "mac": "https://docs.gradle.org/current/userguide/installation.html",
+        "linux": "https://docs.gradle.org/current/userguide/installation.html"
+      },
+      "tags": [
+        "java",
+        "android"
+      ],
+      "lastVerified": "2026-03-21"
+    },
+    {
+      "id": "kotlin",
+      "name": "Kotlin",
+      "domainIds": [
+        "java",
+        "mobile-development"
+      ],
+      "category": "Runtime / SDK",
+      "level": "intermediate",
+      "priority": "optional",
+      "description": "Modern JVM language frequently used for Android and backend development.",
+      "officialSite": "https://kotlinlang.org",
+      "links": {
+        "windows": "https://kotlinlang.org/docs/command-line.html",
+        "mac": "https://kotlinlang.org/docs/command-line.html",
+        "linux": "https://kotlinlang.org/docs/command-line.html"
+      },
+      "tags": [
+        "jvm",
+        "android"
+      ],
+      "lastVerified": "2026-03-21"
+    },
+    {
+      "id": "react-native",
+      "name": "React Native",
+      "domainIds": [
+        "mobile-development"
+      ],
+      "category": "Runtime / SDK",
+      "level": "intermediate",
+      "priority": "optional",
+      "description": "Framework for building native mobile apps with JavaScript and React.",
+      "officialSite": "https://reactnative.dev",
+      "links": {
+        "windows": "https://reactnative.dev/docs/set-up-your-environment",
+        "mac": "https://reactnative.dev/docs/set-up-your-environment",
+        "linux": "https://reactnative.dev/docs/set-up-your-environment"
+      },
+      "tags": [
+        "mobile",
+        "react"
+      ],
+      "lastVerified": "2026-03-21"
+    },
+    {
+      "id": "pandas",
+      "name": "pandas",
+      "domainIds": [
+        "data-science"
+      ],
+      "category": "Package Manager",
+      "level": "beginner",
+      "priority": "required",
+      "description": "Core Python data analysis library for tabular data exploration and transformation.",
+      "officialSite": "https://pandas.pydata.org",
+      "links": {
+        "windows": "https://pandas.pydata.org/docs/getting_started/install.html",
+        "mac": "https://pandas.pydata.org/docs/getting_started/install.html",
+        "linux": "https://pandas.pydata.org/docs/getting_started/install.html"
+      },
+      "tags": [
+        "python",
+        "data-analysis"
+      ],
+      "lastVerified": "2026-03-21"
+    },
+    {
+      "id": "scikit-learn",
+      "name": "scikit-learn",
+      "domainIds": [
+        "data-science",
+        "ai-ml-engineering"
+      ],
+      "category": "Package Manager",
+      "level": "intermediate",
+      "priority": "required",
+      "description": "Machine learning toolkit for classic ML models, preprocessing, and evaluation.",
+      "officialSite": "https://scikit-learn.org",
+      "links": {
+        "windows": "https://scikit-learn.org/stable/install.html",
+        "mac": "https://scikit-learn.org/stable/install.html",
+        "linux": "https://scikit-learn.org/stable/install.html"
+      },
+      "tags": [
+        "ml",
+        "python"
+      ],
+      "lastVerified": "2026-03-21"
+    },
+    {
+      "id": "kubectl",
+      "name": "kubectl",
+      "domainIds": [
+        "devops",
+        "cloud-computing"
+      ],
+      "category": "Utilities",
+      "level": "intermediate",
+      "priority": "required",
+      "description": "Kubernetes CLI for managing clusters, workloads, and deployment workflows.",
+      "officialSite": "https://kubernetes.io/docs/tasks/tools/",
+      "links": {
+        "windows": "https://kubernetes.io/docs/tasks/tools/install-kubectl-windows/",
+        "mac": "https://kubernetes.io/docs/tasks/tools/install-kubectl-macos/",
+        "linux": "https://kubernetes.io/docs/tasks/tools/install-kubectl-linux/"
+      },
+      "tags": [
+        "kubernetes",
+        "containers"
+      ],
+      "lastVerified": "2026-03-21"
+    },
+    {
+      "id": "helm",
+      "name": "Helm",
+      "domainIds": [
+        "devops",
+        "cloud-computing"
+      ],
+      "category": "Utilities",
+      "level": "intermediate",
+      "priority": "optional",
+      "description": "Package manager for Kubernetes applications and release management.",
+      "officialSite": "https://helm.sh",
+      "links": {
+        "windows": "https://helm.sh/docs/intro/install/",
+        "mac": "https://helm.sh/docs/intro/install/",
+        "linux": "https://helm.sh/docs/intro/install/"
+      },
+      "tags": [
+        "kubernetes",
+        "deployments"
+      ],
+      "lastVerified": "2026-03-21"
+    },
+    {
+      "id": "azure-cli",
+      "name": "Azure CLI",
+      "domainIds": [
+        "cloud-computing"
+      ],
+      "category": "Utilities",
+      "level": "beginner",
+      "priority": "optional",
+      "description": "Command-line interface for provisioning and operating Microsoft Azure resources.",
+      "officialSite": "https://learn.microsoft.com/en-us/cli/azure/",
+      "links": {
+        "windows": "https://learn.microsoft.com/en-us/cli/azure/install-azure-cli-windows",
+        "mac": "https://learn.microsoft.com/en-us/cli/azure/install-azure-cli-macos",
+        "linux": "https://learn.microsoft.com/en-us/cli/azure/install-azure-cli-linux"
+      },
+      "tags": [
+        "azure",
+        "cloud"
+      ],
+      "lastVerified": "2026-03-21"
+    },
+    {
+      "id": "gcloud-cli",
+      "name": "Google Cloud CLI",
+      "domainIds": [
+        "cloud-computing"
+      ],
+      "category": "Utilities",
+      "level": "beginner",
+      "priority": "optional",
+      "description": "Official CLI for Google Cloud projects, services, and IAM workflows.",
+      "officialSite": "https://cloud.google.com/sdk",
+      "links": {
+        "windows": "https://docs.cloud.google.com/sdk/docs/install-sdk",
+        "mac": "https://docs.cloud.google.com/sdk/docs/install-sdk",
+        "linux": "https://docs.cloud.google.com/sdk/docs/install-sdk"
+      },
+      "tags": [
+        "gcp",
+        "cloud"
+      ],
+      "lastVerified": "2026-03-21"
+    },
+    {
+      "id": "owasp-zap",
+      "name": "OWASP ZAP",
+      "domainIds": [
+        "cybersecurity"
+      ],
+      "category": "Utilities",
+      "level": "intermediate",
+      "priority": "optional",
+      "description": "Open-source web application security scanner for safe testing and learning.",
+      "officialSite": "https://www.zaproxy.org",
+      "links": {
+        "windows": "https://www.zaproxy.org/download/",
+        "mac": "https://www.zaproxy.org/download/",
+        "linux": "https://www.zaproxy.org/download/"
+      },
+      "tags": [
+        "web-security",
+        "scanner"
+      ],
+      "lastVerified": "2026-03-21"
+    },
+    {
+      "id": "burp-suite-community",
+      "name": "Burp Suite Community",
+      "domainIds": [
+        "cybersecurity"
+      ],
+      "category": "Utilities",
+      "level": "intermediate",
+      "priority": "optional",
+      "description": "Web security testing proxy and toolkit for ethical assessment workflows.",
+      "officialSite": "https://portswigger.net/burp/communitydownload",
+      "links": {
+        "windows": "https://portswigger.net/burp/communitydownload",
+        "mac": "https://portswigger.net/burp/communitydownload",
+        "linux": "https://portswigger.net/burp/communitydownload"
+      },
+      "tags": [
+        "web-security",
+        "proxy"
+      ],
+      "lastVerified": "2026-03-21"
+    },
+    {
+      "id": "blender",
+      "name": "Blender",
+      "domainIds": [
+        "game-development"
+      ],
+      "category": "Utilities",
+      "level": "intermediate",
+      "priority": "optional",
+      "description": "Open-source 3D modeling and animation suite for game asset creation.",
+      "officialSite": "https://www.blender.org",
+      "links": {
+        "windows": "https://www.blender.org/download/",
+        "mac": "https://www.blender.org/download/",
+        "linux": "https://www.blender.org/download/"
+      },
+      "tags": [
+        "3d",
+        "assets"
+      ],
+      "lastVerified": "2026-03-21"
+    },
+    {
+      "id": "unreal-engine",
+      "name": "Unreal Engine",
+      "domainIds": [
+        "game-development"
+      ],
+      "category": "Editor / IDE",
+      "level": "advanced",
+      "priority": "optional",
+      "description": "AAA-capable real-time 3D engine for high-fidelity game development.",
+      "officialSite": "https://www.unrealengine.com",
+      "links": {
+        "windows": "https://www.unrealengine.com/en-US/download",
+        "mac": "https://www.unrealengine.com/en-US/download"
+      },
+      "tags": [
+        "engine",
+        "3d"
+      ],
+      "lastVerified": "2026-03-21"
+    },
+    {
+      "id": "transformers",
+      "name": "Hugging Face Transformers",
+      "domainIds": [
+        "ai-ml-engineering"
+      ],
+      "category": "Package Manager",
+      "level": "intermediate",
+      "priority": "optional",
+      "description": "Library for training and deploying transformer models for NLP, vision, and multimodal tasks.",
+      "officialSite": "https://huggingface.co/docs/transformers",
+      "links": {
+        "windows": "https://huggingface.co/docs/transformers/installation",
+        "mac": "https://huggingface.co/docs/transformers/installation",
+        "linux": "https://huggingface.co/docs/transformers/installation"
+      },
+      "tags": [
+        "nlp",
+        "llm"
+      ],
+      "lastVerified": "2026-03-21"
+    },
+    {
+      "id": "mlflow",
+      "name": "MLflow",
+      "domainIds": [
+        "ai-ml-engineering",
+        "data-science"
+      ],
+      "category": "Utilities",
+      "level": "advanced",
+      "priority": "optional",
+      "description": "Experiment tracking and model lifecycle management platform for ML teams.",
+      "officialSite": "https://mlflow.org",
+      "links": {
+        "windows": "https://mlflow.org/docs/latest/getting-started/intro-quickstart",
+        "mac": "https://mlflow.org/docs/latest/getting-started/intro-quickstart",
+        "linux": "https://mlflow.org/docs/latest/getting-started/intro-quickstart"
+      },
+      "tags": [
+        "experiments",
+        "mlops"
+      ],
+      "lastVerified": "2026-03-21"
+    },
+    {
+      "id": "vscode-eslint-extension",
+      "name": "ESLint (VS Code)",
+      "domainIds": [
+        "web-development",
+        "devops"
+      ],
+      "category": "Extensions",
+      "level": "beginner",
+      "priority": "required",
+      "description": "Surface lint issues in-editor and auto-fix many common problems.",
+      "officialSite": "https://marketplace.visualstudio.com/items?itemName=dbaeumer.vscode-eslint",
+      "links": {
+        "windows": "https://marketplace.visualstudio.com/items?itemName=dbaeumer.vscode-eslint",
+        "mac": "https://marketplace.visualstudio.com/items?itemName=dbaeumer.vscode-eslint",
+        "linux": "https://marketplace.visualstudio.com/items?itemName=dbaeumer.vscode-eslint"
+      },
+      "tags": [
+        "vscode",
+        "lint"
+      ],
+      "lastVerified": "2026-03-21"
+    },
+    {
+      "id": "vscode-prettier-extension",
+      "name": "Prettier - Code formatter",
+      "domainIds": [
+        "web-development",
+        "python",
+        "java"
+      ],
+      "category": "Extensions",
+      "level": "beginner",
+      "priority": "required",
+      "description": "Consistent formatting with one save action for many languages.",
+      "officialSite": "https://marketplace.visualstudio.com/items?itemName=esbenp.prettier-vscode",
+      "links": {
+        "windows": "https://marketplace.visualstudio.com/items?itemName=esbenp.prettier-vscode",
+        "mac": "https://marketplace.visualstudio.com/items?itemName=esbenp.prettier-vscode",
+        "linux": "https://marketplace.visualstudio.com/items?itemName=esbenp.prettier-vscode"
+      },
+      "tags": [
+        "vscode",
+        "formatter"
+      ],
+      "lastVerified": "2026-03-21"
+    },
+    {
+      "id": "vscode-gitlens-extension",
+      "name": "GitLens",
+      "domainIds": [
+        "web-development",
+        "python",
+        "devops"
+      ],
+      "category": "Extensions",
+      "level": "beginner",
+      "priority": "optional",
+      "description": "Shows rich git history, blame, and code ownership inside VS Code.",
+      "officialSite": "https://marketplace.visualstudio.com/items?itemName=eamodio.gitlens",
+      "links": {
+        "windows": "https://marketplace.visualstudio.com/items?itemName=eamodio.gitlens",
+        "mac": "https://marketplace.visualstudio.com/items?itemName=eamodio.gitlens",
+        "linux": "https://marketplace.visualstudio.com/items?itemName=eamodio.gitlens"
+      },
+      "tags": [
+        "vscode",
+        "git"
+      ],
+      "lastVerified": "2026-03-21"
+    },
+    {
+      "id": "vscode-python-extension",
+      "name": "Python (VS Code)",
+      "domainIds": [
+        "python",
+        "data-science",
+        "ai-ml-engineering"
+      ],
+      "category": "Extensions",
+      "level": "beginner",
+      "priority": "required",
+      "description": "Core Python extension for running, debugging, and testing Python in VS Code.",
+      "officialSite": "https://marketplace.visualstudio.com/items?itemName=ms-python.python",
+      "links": {
+        "windows": "https://marketplace.visualstudio.com/items?itemName=ms-python.python",
+        "mac": "https://marketplace.visualstudio.com/items?itemName=ms-python.python",
+        "linux": "https://marketplace.visualstudio.com/items?itemName=ms-python.python"
+      },
+      "tags": [
+        "vscode",
+        "python"
+      ],
+      "lastVerified": "2026-03-21"
+    },
+    {
+      "id": "vscode-pylance-extension",
+      "name": "Pylance",
+      "domainIds": [
+        "python",
+        "data-science",
+        "ai-ml-engineering"
+      ],
+      "category": "Extensions",
+      "level": "beginner",
+      "priority": "required",
+      "description": "High-performance Python language server with strong type-aware completions.",
+      "officialSite": "https://marketplace.visualstudio.com/items?itemName=ms-python.vscode-pylance",
+      "links": {
+        "windows": "https://marketplace.visualstudio.com/items?itemName=ms-python.vscode-pylance",
+        "mac": "https://marketplace.visualstudio.com/items?itemName=ms-python.vscode-pylance",
+        "linux": "https://marketplace.visualstudio.com/items?itemName=ms-python.vscode-pylance"
+      },
+      "tags": [
+        "vscode",
+        "python"
+      ],
+      "lastVerified": "2026-03-21"
+    },
+    {
+      "id": "vscode-jupyter-extension",
+      "name": "Jupyter (VS Code)",
+      "domainIds": [
+        "python",
+        "data-science",
+        "ai-ml-engineering"
+      ],
+      "category": "Extensions",
+      "level": "beginner",
+      "priority": "required",
+      "description": "Run notebooks, inspect variables, and execute cells from VS Code.",
+      "officialSite": "https://marketplace.visualstudio.com/items?itemName=ms-toolsai.jupyter",
+      "links": {
+        "windows": "https://marketplace.visualstudio.com/items?itemName=ms-toolsai.jupyter",
+        "mac": "https://marketplace.visualstudio.com/items?itemName=ms-toolsai.jupyter",
+        "linux": "https://marketplace.visualstudio.com/items?itemName=ms-toolsai.jupyter"
+      },
+      "tags": [
+        "vscode",
+        "notebooks"
+      ],
+      "lastVerified": "2026-03-21"
+    },
+    {
+      "id": "vscode-cpptools-extension",
+      "name": "C/C++ (VS Code)",
+      "domainIds": [
+        "c-cpp",
+        "game-development"
+      ],
+      "category": "Extensions",
+      "level": "beginner",
+      "priority": "required",
+      "description": "IntelliSense, debugging, and language support for C and C++ projects.",
+      "officialSite": "https://marketplace.visualstudio.com/items?itemName=ms-vscode.cpptools",
+      "links": {
+        "windows": "https://marketplace.visualstudio.com/items?itemName=ms-vscode.cpptools",
+        "mac": "https://marketplace.visualstudio.com/items?itemName=ms-vscode.cpptools",
+        "linux": "https://marketplace.visualstudio.com/items?itemName=ms-vscode.cpptools"
+      },
+      "tags": [
+        "vscode",
+        "cpp"
+      ],
+      "lastVerified": "2026-03-21"
+    },
+    {
+      "id": "vscode-cmake-tools-extension",
+      "name": "CMake Tools",
+      "domainIds": [
+        "c-cpp"
+      ],
+      "category": "Extensions",
+      "level": "intermediate",
+      "priority": "optional",
+      "description": "Configure, build, and debug CMake-based projects directly in VS Code.",
+      "officialSite": "https://marketplace.visualstudio.com/items?itemName=ms-vscode.cmake-tools",
+      "links": {
+        "windows": "https://marketplace.visualstudio.com/items?itemName=ms-vscode.cmake-tools",
+        "mac": "https://marketplace.visualstudio.com/items?itemName=ms-vscode.cmake-tools",
+        "linux": "https://marketplace.visualstudio.com/items?itemName=ms-vscode.cmake-tools"
+      },
+      "tags": [
+        "vscode",
+        "cmake"
+      ],
+      "lastVerified": "2026-03-21"
+    },
+    {
+      "id": "vscode-java-pack-extension",
+      "name": "Extension Pack for Java",
+      "domainIds": [
+        "java"
+      ],
+      "category": "Extensions",
+      "level": "beginner",
+      "priority": "required",
+      "description": "All-in-one Java setup pack for coding, debugging, and Maven/Gradle workflows.",
+      "officialSite": "https://marketplace.visualstudio.com/items?itemName=vscjava.vscode-java-pack",
+      "links": {
+        "windows": "https://marketplace.visualstudio.com/items?itemName=vscjava.vscode-java-pack",
+        "mac": "https://marketplace.visualstudio.com/items?itemName=vscjava.vscode-java-pack",
+        "linux": "https://marketplace.visualstudio.com/items?itemName=vscjava.vscode-java-pack"
+      },
+      "tags": [
+        "vscode",
+        "java"
+      ],
+      "lastVerified": "2026-03-21"
+    },
+    {
+      "id": "vscode-gradle-extension",
+      "name": "Gradle for Java",
+      "domainIds": [
+        "java",
+        "mobile-development"
+      ],
+      "category": "Extensions",
+      "level": "intermediate",
+      "priority": "optional",
+      "description": "Improves Gradle build integration for Java and Android projects in VS Code.",
+      "officialSite": "https://marketplace.visualstudio.com/items?itemName=vscjava.vscode-gradle",
+      "links": {
+        "windows": "https://marketplace.visualstudio.com/items?itemName=vscjava.vscode-gradle",
+        "mac": "https://marketplace.visualstudio.com/items?itemName=vscjava.vscode-gradle",
+        "linux": "https://marketplace.visualstudio.com/items?itemName=vscjava.vscode-gradle"
+      },
+      "tags": [
+        "vscode",
+        "gradle"
+      ],
+      "lastVerified": "2026-03-21"
+    },
+    {
+      "id": "vscode-flutter-extension",
+      "name": "Flutter (VS Code)",
+      "domainIds": [
+        "mobile-development"
+      ],
+      "category": "Extensions",
+      "level": "beginner",
+      "priority": "required",
+      "description": "Flutter project, debugging, and widget tooling for VS Code.",
+      "officialSite": "https://marketplace.visualstudio.com/items?itemName=Dart-Code.flutter",
+      "links": {
+        "windows": "https://marketplace.visualstudio.com/items?itemName=Dart-Code.flutter",
+        "mac": "https://marketplace.visualstudio.com/items?itemName=Dart-Code.flutter",
+        "linux": "https://marketplace.visualstudio.com/items?itemName=Dart-Code.flutter"
+      },
+      "tags": [
+        "vscode",
+        "flutter"
+      ],
+      "lastVerified": "2026-03-21"
+    },
+    {
+      "id": "vscode-dart-extension",
+      "name": "Dart (VS Code)",
+      "domainIds": [
+        "mobile-development"
+      ],
+      "category": "Extensions",
+      "level": "beginner",
+      "priority": "required",
+      "description": "Language support and debugging tools for Dart development in VS Code.",
+      "officialSite": "https://marketplace.visualstudio.com/items?itemName=Dart-Code.dart-code",
+      "links": {
+        "windows": "https://marketplace.visualstudio.com/items?itemName=Dart-Code.dart-code",
+        "mac": "https://marketplace.visualstudio.com/items?itemName=Dart-Code.dart-code",
+        "linux": "https://marketplace.visualstudio.com/items?itemName=Dart-Code.dart-code"
+      },
+      "tags": [
+        "vscode",
+        "dart"
+      ],
+      "lastVerified": "2026-03-21"
+    },
+    {
+      "id": "vscode-docker-extension",
+      "name": "Docker (VS Code)",
+      "domainIds": [
+        "devops",
+        "cloud-computing",
+        "web-development"
+      ],
+      "category": "Extensions",
+      "level": "beginner",
+      "priority": "required",
+      "description": "Build, run, and inspect containers from inside VS Code.",
+      "officialSite": "https://marketplace.visualstudio.com/items?itemName=ms-azuretools.vscode-docker",
+      "links": {
+        "windows": "https://marketplace.visualstudio.com/items?itemName=ms-azuretools.vscode-docker",
+        "mac": "https://marketplace.visualstudio.com/items?itemName=ms-azuretools.vscode-docker",
+        "linux": "https://marketplace.visualstudio.com/items?itemName=ms-azuretools.vscode-docker"
+      },
+      "tags": [
+        "vscode",
+        "docker"
+      ],
+      "lastVerified": "2026-03-21"
+    },
+    {
+      "id": "vscode-terraform-extension",
+      "name": "HashiCorp Terraform",
+      "domainIds": [
+        "devops",
+        "cloud-computing"
+      ],
+      "category": "Extensions",
+      "level": "intermediate",
+      "priority": "required",
+      "description": "Terraform language support, formatting, and validation inside VS Code.",
+      "officialSite": "https://marketplace.visualstudio.com/items?itemName=HashiCorp.terraform",
+      "links": {
+        "windows": "https://marketplace.visualstudio.com/items?itemName=HashiCorp.terraform",
+        "mac": "https://marketplace.visualstudio.com/items?itemName=HashiCorp.terraform",
+        "linux": "https://marketplace.visualstudio.com/items?itemName=HashiCorp.terraform"
+      },
+      "tags": [
+        "vscode",
+        "terraform"
+      ],
+      "lastVerified": "2026-03-21"
+    },
+    {
+      "id": "vscode-kubernetes-extension",
+      "name": "Kubernetes (VS Code)",
+      "domainIds": [
+        "devops",
+        "cloud-computing"
+      ],
+      "category": "Extensions",
+      "level": "intermediate",
+      "priority": "optional",
+      "description": "Manage manifests and inspect Kubernetes resources directly from VS Code.",
+      "officialSite": "https://marketplace.visualstudio.com/items?itemName=ms-kubernetes-tools.vscode-kubernetes-tools",
+      "links": {
+        "windows": "https://marketplace.visualstudio.com/items?itemName=ms-kubernetes-tools.vscode-kubernetes-tools",
+        "mac": "https://marketplace.visualstudio.com/items?itemName=ms-kubernetes-tools.vscode-kubernetes-tools",
+        "linux": "https://marketplace.visualstudio.com/items?itemName=ms-kubernetes-tools.vscode-kubernetes-tools"
+      },
+      "tags": [
+        "vscode",
+        "kubernetes"
+      ],
+      "lastVerified": "2026-03-21"
+    },
+    {
+      "id": "vscode-remote-containers-extension",
+      "name": "Dev Containers",
+      "domainIds": [
+        "devops",
+        "web-development",
+        "python"
+      ],
+      "category": "Extensions",
+      "level": "intermediate",
+      "priority": "optional",
+      "description": "Open projects inside reproducible development containers.",
+      "officialSite": "https://marketplace.visualstudio.com/items?itemName=ms-vscode-remote.remote-containers",
+      "links": {
+        "windows": "https://marketplace.visualstudio.com/items?itemName=ms-vscode-remote.remote-containers",
+        "mac": "https://marketplace.visualstudio.com/items?itemName=ms-vscode-remote.remote-containers",
+        "linux": "https://marketplace.visualstudio.com/items?itemName=ms-vscode-remote.remote-containers"
+      },
+      "tags": [
+        "vscode",
+        "containers"
+      ],
+      "lastVerified": "2026-03-21"
+    },
+    {
+      "id": "vscode-github-copilot-extension",
+      "name": "GitHub Copilot",
+      "domainIds": [
+        "web-development",
+        "python",
+        "c-cpp",
+        "java",
+        "mobile-development",
+        "data-science",
+        "devops",
+        "cybersecurity",
+        "cloud-computing",
+        "game-development",
+        "ai-ml-engineering"
+      ],
+      "category": "Extensions",
+      "level": "beginner",
+      "priority": "optional",
+      "description": "AI coding assistant for faster code completion, editing, and task execution.",
+      "officialSite": "https://marketplace.visualstudio.com/items?itemName=GitHub.copilot",
+      "links": {
+        "windows": "https://marketplace.visualstudio.com/items?itemName=GitHub.copilot",
+        "mac": "https://marketplace.visualstudio.com/items?itemName=GitHub.copilot",
+        "linux": "https://marketplace.visualstudio.com/items?itemName=GitHub.copilot"
+      },
+      "tags": [
+        "vscode",
+        "ai"
+      ],
+      "lastVerified": "2026-03-21"
+    },
+    {
+      "id": "vscode-postman-extension",
+      "name": "Postman for VS Code",
+      "domainIds": [
+        "web-development",
+        "devops"
+      ],
+      "category": "Extensions",
+      "level": "intermediate",
+      "priority": "optional",
+      "description": "Explore and test APIs from VS Code with Postman workflows.",
+      "officialSite": "https://marketplace.visualstudio.com/items?itemName=Postman.postman-for-vscode",
+      "links": {
+        "windows": "https://marketplace.visualstudio.com/items?itemName=Postman.postman-for-vscode",
+        "mac": "https://marketplace.visualstudio.com/items?itemName=Postman.postman-for-vscode",
+        "linux": "https://marketplace.visualstudio.com/items?itemName=Postman.postman-for-vscode"
+      },
+      "tags": [
+        "vscode",
+        "api"
+      ],
+      "lastVerified": "2026-03-21"
+    },
+    {
+      "id": "vscode-spell-checker-extension",
+      "name": "Code Spell Checker",
+      "domainIds": [
+        "web-development",
+        "python",
+        "java"
+      ],
+      "category": "Extensions",
+      "level": "beginner",
+      "priority": "optional",
+      "description": "Catches typos in code, comments, and markdown before they ship.",
+      "officialSite": "https://marketplace.visualstudio.com/items?itemName=streetsidesoftware.code-spell-checker",
+      "links": {
+        "windows": "https://marketplace.visualstudio.com/items?itemName=streetsidesoftware.code-spell-checker",
+        "mac": "https://marketplace.visualstudio.com/items?itemName=streetsidesoftware.code-spell-checker",
+        "linux": "https://marketplace.visualstudio.com/items?itemName=streetsidesoftware.code-spell-checker"
+      },
+      "tags": [
+        "vscode",
+        "quality"
+      ],
+      "lastVerified": "2026-03-21"
     }
   ]
 }

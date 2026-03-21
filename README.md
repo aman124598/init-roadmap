@@ -1,11 +1,13 @@
 # StarterStack
 
-StarterStack is a minimalist web app that helps beginners install the right development tools from one place.
+StarterStack is a minimalist web app for plug-and-play developer stacks tied to specific goals.
 
-Instead of searching many websites, learners can:
-- Pick a tech domain
-- See curated tools for that domain
+Instead of browsing a generic directory, learners can:
+- Pick a goal-oriented stack
+- Use one-click stack modes (Quickstart, Builder, Specialist)
 - Filter by operating system
+- Filter by required vs optional tools
+- See VS Code extensions they should install first
 - Follow level-wise recommendations: Beginner, Intermediate, Advanced
 - Open trusted official install links
 
@@ -13,7 +15,7 @@ Instead of searching many websites, learners can:
 
 Beginners often get stuck before writing their first line of code because setup is fragmented.
 
-StarterStack solves that by giving a clear, domain-based starter pack with practical defaults and less noise.
+StarterStack solves that by giving goal-first stacks with practical defaults and less noise.
 
 ## Current Domains
 
@@ -31,14 +33,18 @@ StarterStack solves that by giving a clear, domain-based starter pack with pract
 
 ## Core Features
 
-- Domain cards on the homepage
-- Domain-specific tool listing pages
+- Goal-oriented stack cards on the homepage
+- Domain stack pages with one-click stack modes
+- Stack checklist panel with required and optional counts
+- VS Code extension starter recommendations per domain
 - Search by name/category/tag
 - OS filter: Windows, macOS, Linux
 - Level filter: Beginner, Intermediate, Advanced
+- Priority filter: Required, Optional, or both
 - Tool metadata:
 	- Category
 	- Level
+	- Priority (required or optional)
 	- Tags
 	- Last verified date
 	- Official site and install link
@@ -111,11 +117,20 @@ Each tool entry includes:
 - domainIds
 - category
 - level
+- priority
 - description
 - officialSite
 - links (OS-specific)
 - tags
 - lastVerified
+
+Each domain entry includes:
+- id
+- name
+- description
+- audience
+- goal
+- color
 
 ## Content Update Workflow
 

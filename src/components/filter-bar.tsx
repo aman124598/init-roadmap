@@ -12,6 +12,8 @@ type FilterBarProps = {
   onCategoryChange: (category: string) => void;
   selectedLevel: string;
   onLevelChange: (level: string) => void;
+  selectedPriority: string;
+  onPriorityChange: (priority: string) => void;
 };
 
 const osOptions: OSKey[] = ["windows", "mac", "linux"];
@@ -26,10 +28,12 @@ export function FilterBar({
   onCategoryChange,
   selectedLevel,
   onLevelChange,
+  selectedPriority,
+  onPriorityChange,
 }: FilterBarProps) {
   return (
     <section className="sticky top-0 z-10 rounded-2xl border border-stone-200 bg-[var(--surface)]/95 p-4 backdrop-blur">
-      <div className="grid gap-4 md:grid-cols-2 xl:grid-cols-[1.2fr_auto_auto_auto] xl:items-center">
+      <div className="grid gap-4 md:grid-cols-2 xl:grid-cols-[1.2fr_auto_auto_auto_auto] xl:items-center">
         <label className="block">
           <span className="mb-2 block text-xs font-semibold uppercase tracking-wide text-stone-500">Search tools</span>
           <input
@@ -50,8 +54,8 @@ export function FilterBar({
                 type="button"
                 onClick={() => onOSChange(os)}
                 className={`rounded-full px-3 py-1.5 text-xs font-semibold uppercase tracking-wide transition ${selectedOS === os
-                    ? "bg-stone-900 text-stone-50"
-                    : "bg-stone-100 text-stone-700 hover:bg-stone-200"
+                  ? "bg-stone-900 text-stone-50"
+                  : "bg-stone-100 text-stone-700 hover:bg-stone-200"
                   }`}
               >
                 {os}
@@ -87,6 +91,19 @@ export function FilterBar({
             <option value="beginner">Beginner</option>
             <option value="intermediate">Intermediate</option>
             <option value="advanced">Advanced</option>
+          </select>
+        </label>
+
+        <label className="block">
+          <span className="mb-2 block text-xs font-semibold uppercase tracking-wide text-stone-500">Priority</span>
+          <select
+            value={selectedPriority}
+            onChange={(event) => onPriorityChange(event.target.value)}
+            className="rounded-xl border border-stone-300 bg-stone-50 px-3 py-2 text-sm text-stone-900 outline-none ring-[var(--ring)] transition focus:ring-2"
+          >
+            <option value="all">Required + Optional</option>
+            <option value="required">Required only</option>
+            <option value="optional">Optional only</option>
           </select>
         </label>
       </div>
